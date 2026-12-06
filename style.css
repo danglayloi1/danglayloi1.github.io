@@ -414,6 +414,8 @@ li::marker { color: var(--red); }
 .skills > div { border-top: 1.5px solid var(--ink); padding-top: .6rem; }
 .skills dt { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 .skills dd { margin: .2rem 0 0; }
+.skills .wide { grid-column: 1 / -1; }
+.skills .wide dd { font-family: var(--display); font-weight: 600; font-size: 1.25rem; letter-spacing: -.01em; }
 
 /* ---------- footer ---------- */
 .footer {

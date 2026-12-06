@@ -14,6 +14,7 @@ assets/      ← favicon, résumé PDF
 - **New contest result:** copy a `<tr>` in the Competitions table. Use the verdict classes `gold`, `silver`, `bronze`, `plain`.
 - **New project / job:** copy an `<article class="project">` or a timeline `<li class="item">`.
 - **New résumé:** replace `assets/Tran_Hai_Dang_Resume.pdf` and keep the same filename.
+- **Changed `style.css` or `script.js`?** Bump the `?v=` date on their links in `index.html` so visitors don't get a stale cached copy.
 
 ## Preview
 
