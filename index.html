@@ -208,6 +208,26 @@
 
         <article class="project feature">
           <div class="item-head">
+            <h3><a href="https://github.com/danglayloi1/shellayloi" target="_blank" rel="noopener">Shellayloi ↗</a></h3>
+            <span class="date">Dec 2026</span>
+          </div>
+          <p>
+            A Unix shell I wrote from scratch in C++20 on Linux, to learn how processes,
+            pipes, signals and terminals really work. It has a recursive-descent parser,
+            pipelines, redirection, job control, word splitting, and globbing with my own matcher.
+          </p>
+          <ul>
+            <li><strong>Job control:</strong> every job runs in its own process group, so Ctrl-C and Ctrl-Z only reach the foreground job; <code>jobs</code>, <code>fg</code> and <code>bg</code> work, even with <code>vim</code>.</li>
+            <li>Globbing (<code>*</code>, <code>?</code>, <code>[a-z]</code>) uses a hand-written matcher: a tokenizer plus a dynamic program.</li>
+            <li>Tested against bash itself: behaviour tests, pseudo-terminal job-control tests, and a <strong>differential fuzzer</strong> (5,000 random scripts, 0 mismatches), all in CI under AddressSanitizer.</li>
+          </ul>
+          <ul class="tags">
+            <li>C++20</li><li>POSIX</li><li>Linux</li><li>CMake</li><li>Python</li><li>GitHub Actions</li>
+          </ul>
+        </article>
+
+        <article class="project">
+          <div class="item-head">
             <h3><a href="https://danglayloi1.github.io/dangopoly" target="_blank" rel="noopener">Dangopoly: Nghe Tinh Edition ↗</a></h3>
             <span class="date">Oct 2026</span>
           </div>
@@ -223,22 +243,6 @@
           </ul>
           <ul class="tags">
             <li>TypeScript</li><li>React</li><li>Cloudflare Workers</li><li>WebSockets</li><li>Vitest</li><li>GitHub Actions</li>
-          </ul>
-        </article>
-
-        <article class="project">
-          <div class="item-head">
-            <h3><a href="https://github.com/danglayloi1/shellayloi" target="_blank" rel="noopener">Shellayloi ↗</a></h3>
-            <span class="date">Dec 2026</span>
-          </div>
-          <p>
-            A Unix shell written from scratch in C++20 on Linux, built to learn how processes,
-            pipes and job control work under the hood. It is tested against bash itself:
-            a judge script runs the same commands in both shells and compares their output
-            and exit codes.
-          </p>
-          <ul class="tags">
-            <li>C++20</li><li>POSIX</li><li>Linux</li><li>CMake</li><li>Python</li><li>GitHub Actions</li>
           </ul>
         </article>
 
@@ -338,7 +342,7 @@
         <dl class="skills">
           <div class="wide"><dt>Strengths</dt><dd>Algorithms &amp; data structures · competitive programming · problem setting · debugging &amp; testing</dd></div>
           <div><dt>Programming</dt><dd><b>C++</b> (primary) · C · Java · C# · Python · HTML / CSS / JavaScript</dd></div>
-          <div><dt>Systems</dt><dd>Linux · POSIX processes (<code>fork</code>, <code>exec</code>, <code>wait</code>) · WSL</dd></div>
+          <div><dt>Systems</dt><dd>Linux · POSIX processes, pipes &amp; signals (<code>fork</code>, <code>exec</code>, <code>waitpid</code>) · job control · WSL</dd></div>
           <div><dt>Web</dt><dd>TypeScript · React · Cloudflare Workers · WebSockets · web performance</dd></div>
           <div><dt>Tools</dt><dd>Git · GitHub Actions (CI) · CMake · Vitest · Unity · Claude Code</dd></div>
           <div><dt>Languages</dt><dd>Vietnamese (native) · English (fluent)</dd></div>
